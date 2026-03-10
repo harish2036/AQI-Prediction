@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Data and databases
+*.csv
+*.sqlite
+.cache.sqlite
+
+# Models
+*.json

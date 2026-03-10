@@ -1,0 +1,20 @@
+# Spatiotemporal Synthetic AQI Monitoring System
+# ─────────────────────────────────────────────────
+
+# Core data & ML
+pandas>=2.0.0
+numpy>=1.24.0
+xgboost>=2.0.0
+scikit-learn>=1.3.0
+
+# Weather API (Open-Meteo)
+openmeteo-requests>=1.1.0
+requests>=2.31.0
+requests-cache>=1.1.0
+retry-requests>=2.0.0
+
+# Geocoding fallback
+geopy>=2.4.0
+
+# Streamlit UI
+streamlit>=1.28.0
